@@ -171,9 +171,3 @@ Run `python import_real_data.py` at any time to re-ingest and verify database re
 | **College Websites** | `/api/websites`, `/api/websites/{site_id}` | `GET`, `POST`, `PUT`, `DELETE` |
 
 ---
-
-## Application URLs
-
-- **Interactive Voice Chatbot**: [http://127.0.0.1:8000/](http://127.0.0.1:8000/)
-- **Admin Management Portal**: [http://127.0.0.1:8000/admin](http://127.0.0.1:8000/admin)
-- **FastAPI Interactive Swagger Docs**: [http://127.0.0.1:8000/docs](http://127.0.0.1:8000/docs)
